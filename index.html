@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AccountInfo</title>
+  <meta name="description" content="AccountInfo reads a TikTok account's own profile and post statistics, with the owner's permission.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="brand" href="./"><img src="logo.jpg" alt="">AccountInfo</a>
+      <nav>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>AccountInfo</h1>
+    <p class="lead">A small desktop tool that reads a TikTok account's own profile and post statistics, with the owner's permission, so the owner can track how their videos perform.</p>
+
+    <p>AccountInfo is run by SoyHinchaDelDato, a TikTok account that publishes data videos about Liga 1, Peru's football league. It is used to follow the account's own results over time: followers, likes and the numbers on each post.</p>
+
+    <h2>How it works</h2>
+    <ol>
+      <li>The account owner opens AccountInfo on their computer and signs in with TikTok.</li>
+      <li>TikTok shows what AccountInfo asks to read. The owner approves or declines.</li>
+      <li>AccountInfo reads the approved data and saves a dated snapshot on the owner's computer.</li>
+      <li>The owner compares the snapshots to see how each video performs over its first days and weeks.</li>
+    </ol>
+
+    <h2>What it reads</h2>
+    <table>
+      <tr><th>Permission</th><th>Data</th></tr>
+      <tr><td><code>user.info.basic</code></td><td>Account ID, display name and profile picture, to know which account the numbers belong to.</td></tr>
+      <tr><td><code>user.info.stats</code></td><td>Follower count, following count, total likes and number of videos.</td></tr>
+      <tr><td><code>video.list</code></td><td>The account's public videos: ID, title and description, date, link, length, and their view, like, comment and share counts.</td></tr>
+    </table>
+
+    <h2>What it doesn't do</h2>
+    <ul>
+      <li>It doesn't post, edit, delete, like, comment or follow.</li>
+      <li>It doesn't read messages, drafts or private videos.</li>
+      <li>It doesn't read any account that hasn't approved it.</li>
+      <li>It doesn't sell or share data, and it shows no ads.</li>
+    </ul>
+
+    <p>More detail is in the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Service</a>.</p>
+
+    <h2>Contact</h2>
+    <p>Questions or requests: open an issue at <a href="https://github.com/gerald512-beep/accountinfo/issues">github.com/gerald512-beep/accountinfo/issues</a>.</p>
+  </main>
+
+  <footer>
+    <div class="bar">
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <span>AccountInfo is not affiliated with or endorsed by TikTok.</span>
+    </div>
+  </footer>
+</body>
+</html>
